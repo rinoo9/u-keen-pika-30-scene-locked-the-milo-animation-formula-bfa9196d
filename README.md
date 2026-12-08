@@ -4,6 +4,12 @@
 [![Rank](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/rinoo9/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/rank.svg)](https://make.fun/bounty/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
 [![Reward](https://make.fun/badge/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/rinoo9/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d/reward.svg)](https://make.fun/bounty/u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d?utm_source=github&utm_medium=readme&utm_campaign=u-keen-pika-30-scene-locked-the-milo-animation-formula-bfa9196d)
 
-A prompt formula a studio can hand to an AI video model to animate "Milo the Orange Cat and the Rain Lantern": a character lock, a sound lock and a visual lock that hold across every scene, a concrete toolchain with settings, and a scene-by-scene application from the first rainy street to the lantern's glow.
+A tight, scene-locked animation formula for "Milo the Orange Cat and the Rain Lantern": one paste-in character lock, one visual lock, and one sound lock keep the same cat, same design, and same framing across every scene, while four short beats build from a dark lantern to a whole street lighting up.
 
-Run `python3 main.py` to write the formula to `/output/entry.txt`.
+## Run
+
+```sh
+python3 main.py
+```
+
+This writes the formula to `/output/entry.txt`.
